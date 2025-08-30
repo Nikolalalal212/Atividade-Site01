@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Produtos</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="js.script.js"></script>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-image: url("https://www.w3schools.com/w3images/nature.jpg");
+            background-size: cover;
+              background-position: center; 
+              background-attachment: fixed; 
+        }
+    </style>  
+</head>
+<body>
+  
+
+    <div class="d-flex justify-content-center align-items-center bg-warning text-dark p-1">
+        <h1>PRODUTOS</h1>
+    </div>
+
+  <header>
+    <div class="d-flex justify-content-center align-items-center" >
+        <ul class="nav nav-tabs">
+            <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="index.html">Início</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="produtos.html">Produtos</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="sobre.html">Sobre</a>
+            </li>
+        </ul>
+      </div>
+  </header>
+
+
+  <main>
+    <div class="produtos">
+        <div class="container text-center">
+            <div class="col" >
+      
+      <!-- Produto 1 -->
+      <div  class="produto" onclick="abrirModal('Cerâmica Marajoara', 
+        'Peça de cerâmica típica da Ilha de Marajó, com grafismos inspirados na cultura indígena.', 
+        'R$ 120,00')">
+        <img src="https://www.museunacional.ufrj.br/dir/exposicoes/arqueologia/img/arqueologia_brasileira/471-1.jpg" height="200px" alt="Cerâmica Marajoara">
+        <h3>Cerâmica Marajoara</h3>
+        <p>R$ 120,00</p>
+      </div>
+
+      <!-- Produto 2 -->
+      <div class="produto" onclick="abrirModal('Cestaria de Palha', 
+        'Cesta artesanal produzida com fibras naturais da Amazônia, ideal para decoração e uso diário.', 
+        'R$ 80,00')">
+        <img src="https://m.media-amazon.com/images/I/61eexgSPXJL._UF894,1000_QL80_.jpg" height="200px" alt="Cestaria de Palha">
+        <h3>Cestaria de Palha</h3>
+        <p>R$ 80,00</p>
+      </div>
+
+      <!-- Produto 3 -->
+      <div class="produto" onclick="abrirModal('Biojoia de Sementes', 
+        'Colar feito com sementes da região amazônica, valorizando a sustentabilidade.', 
+        'R$ 65,00')">
+        <img src="https://cdn.awsli.com.br/2500x2500/2104/2104515/produto/184314284/7ef6cdabee.jpg"  height="200px" alt="Biojoia de Sementes">
+        <h3>Biojoia de Sementes</h3>
+        <p>R$ 65,00</p>
+      </div>
+
+      <!-- Produto 4 -->
+      <div class="produto" onclick="abrirModal('Entalhe em Madeira', 
+        'Escultura artesanal em madeira representando a fauna amazônica.', 
+        'R$ 150,00')">
+        <img src="https://img.elo7.com.br/product/zoom/4E496CE/quadro-guerreiro-entalhe-em-madeira-presente.jpg" height="200px" alt="Entalhe em Madeira">
+        <h3>Entalhe em Madeira</h3>
+        <p>R$ 150,00</p>
+      </div>
+
+      <!-- Produto 5 -->
+      <div class="produto" onclick="abrirModal('Pano de Carajás', 
+        'Tecido artesanal produzido por comunidades indígenas, com grafismos tradicionais.', 
+        'R$ 95,00')">
+        <img src="https://carajas.vtexassets.com/arquivos/ids/26574260-800-800?v=638355341090500000&width=800&height=800&aspect=true" height="200px" alt="Pano de Carajás">
+        <h3>Pano de Carajás</h3>
+        <p>R$ 95,00</p>
+      </div>
+
+      <!-- Produto 6 -->
+      <div class="produto" onclick="abrirModal('Arte em Miriti', 
+        'Brinquedo artesanal feito de miriti (palmeira típica), colorido e leve.', 
+        'R$ 40,00')">
+        <img src="https://conteudo.imguol.com.br/c/entretenimento/9c/2021/06/07/feito-a-mao---miriti-da-amazonia-1623077345001_v2_1440x1920.jpg" height="200px" alt="Arte em Miriti">
+        <h3>Arte em Miriti</h3>
+        <p>R$ 40,00</p>
+      </div>
+</div>
+</div>
+    </div>
+  </main>
+
+  <!-- Modal -->
+  <div id="modal" class="modal">
+    <div class="modal-conteudo">
+      <span class="fechar" onclick="fecharModal()">&times;</span>
+      <h2 id="modal-titulo"></h2>
+      <p id="modal-descricao"></p>
+      <p id="modal-preco"></p>
+    </div>
+  </div>
+</body>
+</html>
